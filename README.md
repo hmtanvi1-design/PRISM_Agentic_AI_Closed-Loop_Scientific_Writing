@@ -3,9 +3,8 @@
 **Author:** Tanvi Hunakunti
 **Programme:** MSc in AI, University of Surrey, School of Computer Science and Electronic Engineering
 **Supervisors:** Dr Matt Spick and Dr Tony Onoja
-**Submission date:** 1 September 2026
 
-This repository accompanies the MSc dissertation *PRISM: Agentic AI Closed-Loop Scientific Writing* and holds the full trace log for the OpenAI PRISM closed-loop autonomous scientific writing workflow applied to three metabolomics source datasets by a non-domain operator. The dissertation itself is submitted separately through the university system.
+This repository accompanies the MSc dissertation *PRISM: Agentic AI Closed-Loop Scientific Writing* and holds the full trace log for the OpenAI PRISM closed-loop autonomous scientific writing workflow applied to three metabolomics source datasets by a non-domain operator.
 
 ## What this repository is for
 
@@ -62,6 +61,3 @@ If citing this repository, please cite the dissertation. A Zenodo DOI will be ad
 
 MIT License
 
-## Contact
-
-For questions about the workflow, the trace logs or the dissertation itself, contact the author through the University of Surrey.
